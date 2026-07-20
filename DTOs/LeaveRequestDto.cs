@@ -4,13 +4,14 @@ namespace LeaveManagementAPI.DTOs
 {
     public class LeaveRequestDto
     {
-        [Required]
+        public string LeaveType { get; set; } = "";
+
+        public bool HalfDay { get; set; }
+
         public DateTime StartDate { get; set; }
 
-        [Required]
         public DateTime EndDate { get; set; }
 
-        [Required]
-        public string Reason { get; set; } = string.Empty;
+        public string Reason { get; set; } = "";
     }
 }

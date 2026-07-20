@@ -12,6 +12,11 @@ public class Employee
 
     public string Department { get; set; } = string.Empty;
 
+    public string EmployeeId { get; set; } = string.Empty;
+    public ICollection<Message> SentMessages { get; set; } = new List<Message>();
+
+    public ICollection<Message> ReceivedMessages { get; set; } = new List<Message>();
+
     public string Role { get; set; } = "Employee";
 
     public ICollection<LeaveRequest> LeaveRequests { get; set; }

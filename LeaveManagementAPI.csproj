@@ -7,13 +7,33 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="hrms-ui-v2\src\NewFolder1\**" />
+    <Compile Remove="leave-management-ui\**" />
+    <Content Remove="hrms-ui-v2\src\NewFolder1\**" />
+    <Content Remove="leave-management-ui\**" />
+    <EmbeddedResource Remove="hrms-ui-v2\src\NewFolder1\**" />
+    <EmbeddedResource Remove="leave-management-ui\**" />
+    <None Remove="hrms-ui-v2\src\NewFolder1\**" />
+    <None Remove="leave-management-ui\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="hrms-ui-v2\src\components" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.11" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.11" />
+	<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="8.0.11" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.11">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="hrms-ui-v2\src\assets\" />
   </ItemGroup>
 
 </Project>
